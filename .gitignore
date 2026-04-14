@@ -14,8 +14,6 @@ env/
 # =========================
 # Environment variables
 # =========================
-.env
-.env.*
 
 # =========================
 # Database files
@@ -31,7 +29,6 @@ env/
 # =========================
 # IDE / Editor
 # =========================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -45,7 +42,6 @@ Thumbs.db
 # =========================
 # Test / output files
 # =========================
-RESULTS.md
 *.csv
 *.xlsx
 
@@ -71,3 +67,5 @@ dist/
 # Jupyter
 # =========================
 .ipynb_checkpoints/
+config.bat
+node_modules
